@@ -1,0 +1,6 @@
+{
+  "name": "Shared Family Budget",
+  "description": "Shared family budget app with Supabase authentication, shared household data pattern, and PDF transaction tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
